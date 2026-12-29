@@ -126,3 +126,6 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+# Directing django where the default user model is
+AUTH_USER_MODEL = 'EveryShop.Seller'
